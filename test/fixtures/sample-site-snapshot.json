@@ -1,0 +1,1219 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-09-04T04:00:00.000Z",
+  "siteBaseUrl": "https://buildsignal.capx-ai.com",
+  "modelCallsEnabled": true,
+  "sources": [
+    {
+      "sourceId": "official-mohurd",
+      "name": "住房和城乡建设部",
+      "shortName": "住建部",
+      "homeUrl": "https://www.mohurd.gov.cn/",
+      "columns": [
+        {
+          "columnId": "policy",
+          "name": "政策发布",
+          "entryUrl": "https://www.mohurd.gov.cn/zhengcefabu/index.html",
+          "articleCount": 2
+        },
+        {
+          "columnId": "news",
+          "name": "建设要闻",
+          "entryUrl": "https://www.mohurd.gov.cn/xinwen/gzdt/index.html",
+          "articleCount": 2
+        },
+        {
+          "columnId": "standards",
+          "name": "标准公告",
+          "entryUrl": "https://www.mohurd.gov.cn/gongkai/fdzdgknr/bzgg/index.html",
+          "articleCount": 1
+        },
+        {
+          "columnId": "consultations",
+          "name": "标准征求意见",
+          "entryUrl": "https://www.mohurd.gov.cn/gongkai/fdzdgknr/zqyj/index.html",
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "sourceId": "official-shanghai",
+      "name": "上海市住房和城乡建设管理委员会",
+      "shortName": "上海住建",
+      "homeUrl": "https://zjw.sh.gov.cn/",
+      "columns": [
+        {
+          "columnId": "disclosure",
+          "name": "主动公开文件",
+          "entryUrl": "https://zjw.sh.gov.cn/zdgk/",
+          "articleCount": 5
+        }
+      ]
+    },
+    {
+      "sourceId": "official-jiangsu",
+      "name": "江苏省住房和城乡建设厅",
+      "shortName": "江苏住建",
+      "homeUrl": "https://jsszfhcxjst.jiangsu.gov.cn/",
+      "columns": [
+        {
+          "columnId": "disclosure",
+          "name": "政府信息公开",
+          "entryUrl": "https://jsszfhcxjst.jiangsu.gov.cn/module/xxgk/subjectinfo.jsp?area=014000052",
+          "articleCount": 5
+        }
+      ]
+    },
+    {
+      "sourceId": "official-shenzhen",
+      "name": "深圳市住房和建设局",
+      "shortName": "深圳住建",
+      "homeUrl": "https://zjj.sz.gov.cn/",
+      "columns": [
+        {
+          "columnId": "notices",
+          "name": "通知公告",
+          "entryUrl": "https://zjj.sz.gov.cn/xxgk/tzgg/",
+          "articleCount": 5
+        }
+      ]
+    },
+    {
+      "sourceId": "official-beijing",
+      "name": "北京市住房和城乡建设委员会",
+      "shortName": "北京住建",
+      "homeUrl": "https://zjw.beijing.gov.cn/",
+      "columns": [
+        {
+          "columnId": "policy",
+          "name": "政策文件",
+          "entryUrl": "https://zjw.beijing.gov.cn/bjjs/zwgk46/zcwj8/index.shtml",
+          "articleCount": 5
+        }
+      ]
+    },
+    {
+      "sourceId": "official-tianjin",
+      "name": "天津市住房和城乡建设委员会",
+      "shortName": "天津住建",
+      "homeUrl": "https://zfcxjs.tj.gov.cn/",
+      "columns": [
+        {
+          "columnId": "normative",
+          "name": "规范性文件",
+          "entryUrl": "https://zfcxjs.tj.gov.cn/xxgk_70/zcwj/wfwj/zcxwj/",
+          "articleCount": 2
+        },
+        {
+          "columnId": "interpretations",
+          "name": "政策解读",
+          "entryUrl": "https://zfcxjs.tj.gov.cn/xxgk_70/zcjdx/",
+          "articleCount": 2
+        },
+        {
+          "columnId": "notices",
+          "name": "通知公告",
+          "entryUrl": "https://zfcxjs.tj.gov.cn/xxgk_70/tzgg/",
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "sourceId": "official-guangdong",
+      "name": "广东省住房和城乡建设厅",
+      "shortName": "广东住建",
+      "homeUrl": "https://zfcxjst.gd.gov.cn/",
+      "columns": [
+        {
+          "columnId": "public-notices",
+          "name": "公示公告",
+          "entryUrl": "https://zfcxjst.gd.gov.cn/xxgk/gsgg/index.html",
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "sourceId": "official-chongqing",
+      "name": "重庆市住房和城乡建设委员会",
+      "shortName": "重庆住建",
+      "homeUrl": "https://zfcxjw.cq.gov.cn/",
+      "columns": [
+        {
+          "columnId": "public-notices",
+          "name": "公示公告",
+          "entryUrl": "https://zfcxjw.cq.gov.cn/zwxx_166/gsgg/",
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "sourceId": "official-henan",
+      "name": "河南省住房和城乡建设厅",
+      "shortName": "河南住建",
+      "homeUrl": "https://hnjs.henan.gov.cn/",
+      "columns": [
+        {
+          "columnId": "notices",
+          "name": "通知公告",
+          "entryUrl": "https://hnjs.henan.gov.cn/zwdt/gsgg/",
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "sourceId": "official-shanxi",
+      "name": "山西省住房和城乡建设厅",
+      "shortName": "山西住建",
+      "homeUrl": "https://zjt.shanxi.gov.cn/",
+      "columns": [
+        {
+          "columnId": "policy-documents",
+          "name": "政策文件",
+          "entryUrl": "https://zjt.shanxi.gov.cn/zwgk/tfwj/",
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "sourceId": "official-suzhou",
+      "name": "苏州市住房和城乡建设局",
+      "shortName": "苏州住建",
+      "homeUrl": "https://zfcjj.suzhou.gov.cn/",
+      "columns": [
+        {
+          "columnId": "notices",
+          "name": "通知公告",
+          "entryUrl": "https://zfcjj.suzhou.gov.cn/szszjj/tzgg/nav_list.shtml",
+          "articleCount": 1
+        }
+      ]
+    },
+    {
+      "sourceId": "official-anhui",
+      "name": "安徽省住房和城乡建设厅",
+      "shortName": "安徽住建",
+      "homeUrl": "https://dohurd.ah.gov.cn/",
+      "columns": [
+        {
+          "columnId": "notices",
+          "name": "通知公告",
+          "entryUrl": "https://dohurd.ah.gov.cn/wjgk/tzgg/index.html",
+          "articleCount": 1
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": 36,
+      "sourceId": "official-tianjin",
+      "sourceName": "天津市住房和城乡建设委员会",
+      "sourceShortName": "天津住建",
+      "columnId": "interpretations",
+      "columnName": "政策解读",
+      "title": "图解绿色建筑项目验收材料清单",
+      "publisher": "天津市住房和城乡建设委员会",
+      "originalUrl": "https://zfcxjs.tj.gov.cn/sample/202609/36/index.shtml",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [],
+      "bodyStatus": "media_only",
+      "attachments": [],
+      "decision": {
+        "docType": "行业动态",
+        "docStage": "官方解读",
+        "coreTracks": [
+          "绿色建筑"
+        ],
+        "domainTags": [
+          "绿色建筑"
+        ],
+        "importanceScore": 62,
+        "tier": "L1",
+        "tierReason": "官方图解供日常查阅",
+        "lowConfidence": false,
+        "provider": "fixture",
+        "model": "fixture",
+        "decidedAt": "2026-09-04T03:00:00.000Z"
+      }
+    },
+    {
+      "id": 35,
+      "sourceId": "official-tianjin",
+      "sourceName": "天津市住房和城乡建设委员会",
+      "sourceShortName": "天津住建",
+      "columnId": "normative",
+      "columnName": "规范性文件",
+      "title": "关于建设工程质量检测资料管理规定（征求意见稿）公开征求意见的通知",
+      "publisher": "天津市住房和城乡建设委员会",
+      "originalUrl": "https://zfcxjs.tj.gov.cn/sample/202609/35/index.shtml",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "检测机构应建立样品流转记录，确保检测报告可追溯至具体工程部位。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [],
+      "bodyParagraphs": [
+        "检测机构应建立样品流转记录，确保检测报告可追溯至具体工程部位。",
+        "具体适用范围、办理要求及配套材料详见原文。",
+        "官网正文末段，随文表单与文字要求请对照查阅。"
+      ],
+      "decision": {
+        "docType": "政策法规",
+        "docStage": "征求意见",
+        "coreTracks": [],
+        "domainTags": [
+          "质量安全"
+        ],
+        "importanceScore": 69,
+        "tier": "L2",
+        "tierReason": "检测资料留存规则正在公开征求意见",
+        "lowConfidence": false,
+        "provider": "fixture",
+        "model": "fixture",
+        "decidedAt": "2026-09-04T03:00:00.000Z"
+      },
+      "ai": {
+        "summary": "该文件处于征求意见阶段，拟明确建设工程质量检测资料的整理、归档和核对要求。",
+        "keyPoints": [
+          "核对检测资料归档范围。",
+          "关注拟议要求及意见反馈入口。"
+        ],
+        "tags": [
+          "质量安全"
+        ],
+        "importanceScore": 69,
+        "importanceReason": "资料归档要求可能影响检测机构和建设单位。",
+        "eventTopicKey": null,
+        "attachmentUsed": false,
+        "attachmentNotes": null,
+        "provider": "fixture",
+        "model": "fixture",
+        "enrichedAt": "2026-09-04T03:05:00.000Z"
+      }
+    },
+    {
+      "id": 34,
+      "sourceId": "official-guangdong",
+      "sourceName": "广东省住房和城乡建设厅",
+      "sourceShortName": "广东住建",
+      "columnId": "public-notices",
+      "columnName": "公示公告",
+      "title": "关于公布省级绿色建筑示范项目评审结果的公示",
+      "publisher": "广东省住房和城乡建设厅",
+      "originalUrl": "https://zfcxjst.gd.gov.cn/xxgk/gsgg/content/post_34.html",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "本次公示汇总各市报送的绿色建筑示范项目评审结果，公示期内接受社会监督。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [],
+      "bodyParagraphs": [
+        "第1项 受理范围。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第2项 项目资料。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第3项 清单核对。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第4项 信息更正。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第5项 材料归档。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第6项 查阅方式。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第7项 结果说明。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第8项 后续事项。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第9项 异议处理。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第10项 公开渠道。本段为省级绿色建筑示范项目评审结果公示的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "省级绿色建筑示范项目评审结果公示全文末段，核对完成后请保存公示记录。"
+      ],
+      "decision": {
+        "docType": "项目与试点",
+        "docStage": "常规发布",
+        "coreTracks": [
+          "绿色建筑"
+        ],
+        "domainTags": [
+          "绿色建筑"
+        ],
+        "importanceScore": 54,
+        "tier": "L1",
+        "tierReason": "示范项目评审结果供查阅",
+        "lowConfidence": false,
+        "provider": "fixture",
+        "model": "fixture",
+        "decidedAt": "2026-09-04T03:00:00.000Z"
+      }
+    },
+    {
+      "id": 33,
+      "sourceId": "official-chongqing",
+      "sourceName": "重庆市住房和城乡建设委员会",
+      "sourceShortName": "重庆住建",
+      "columnId": "public-notices",
+      "columnName": "公示公告",
+      "title": "关于公布建筑施工特种作业人员操作资格证书名单的公告",
+      "publisher": "重庆市住房和城乡建设委员会",
+      "originalUrl": "https://zfcxjw.cq.gov.cn/zwxx_166/gsgg/202609/t20260903_33.html",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "现将考核合格的建筑施工特种作业人员名单予以公布，具体信息可核验附件明细。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [],
+      "bodyParagraphs": [
+        "第1项 受理范围。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第2项 项目资料。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第3项 清单核对。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第4项 信息更正。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第5项 材料归档。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第6项 查阅方式。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第7项 结果说明。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第8项 后续事项。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第9项 异议处理。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "第10项 公开渠道。本段为建筑施工特种作业资格证书发放公告的合成测试文本，用于模拟主管部门就公开事项所作的完整说明。相关单位可按照公告列出的时间和要求查阅所需材料，结合实际情况逐项核对并保留记录。若发现材料存在遗漏或信息不一致，请按页面列示渠道提交核实。处理结果以本轮公示的正式记录为准。",
+        "建筑施工特种作业资格证书发放公告全文末段，核对完成后请保存公示记录。"
+      ],
+      "decision": {
+        "docType": "监管与许可",
+        "docStage": "常规发布",
+        "coreTracks": [],
+        "domainTags": [
+          "建筑市场与资质"
+        ],
+        "importanceScore": 24,
+        "tier": "L0",
+        "tierReason": "常规资格名单公告",
+        "lowConfidence": false,
+        "provider": "fixture",
+        "model": "fixture",
+        "decidedAt": "2026-09-04T03:00:00.000Z"
+      }
+    },
+    {
+      "id": 32,
+      "sourceId": "official-tianjin",
+      "sourceName": "天津市住房和城乡建设委员会",
+      "sourceShortName": "天津住建",
+      "columnId": "interpretations",
+      "columnName": "政策解读",
+      "title": "一图读懂住宅专项维修资金申请流程",
+      "publisher": "天津市住房和城乡建设委员会",
+      "originalUrl": "https://zfcxjs.tj.gov.cn/sample/202609/32/index.shtml",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [],
+      "bodyStatus": "media_only",
+      "attachments": [
+        {
+          "name": "配套说明",
+          "url": "https://zfcxjs.tj.gov.cn/sample/202609/32/notes.pdf"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "sourceId": "official-tianjin",
+      "sourceName": "天津市住房和城乡建设委员会",
+      "sourceShortName": "天津住建",
+      "columnId": "normative",
+      "columnName": "规范性文件",
+      "title": "关于完善房屋修缮工程现场管理的规定",
+      "publisher": "天津市住房和城乡建设委员会",
+      "originalUrl": "https://zfcxjs.tj.gov.cn/sample/202609/31/index.shtml",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "修缮单位应按楼栋编制施工计划，逐项记录公共部位的修复情况。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "实施说明（样表）",
+          "url": "https://zfcxjs.tj.gov.cn/sample/202609/31/instructions.pdf"
+        },
+        {
+          "name": "情况报送表",
+          "url": "https://zfcxjs.tj.gov.cn/sample/202609/31/report.docx"
+        },
+        {
+          "name": "项目明细台账",
+          "url": "https://zfcxjs.tj.gov.cn/sample/202609/31/details.xlsx"
+        },
+        {
+          "name": "填报附件",
+          "url": "https://zfcxjs.tj.gov.cn/sample/202609/31/download?id=31"
+        },
+        {
+          "name": "附件清单",
+          "url": "https://zfcxjs.tj.gov.cn/sample/202609/31/P02026090300000000031.docx"
+        }
+      ],
+      "bodyParagraphs": [
+        "修缮单位应按楼栋编制施工计划，逐项记录公共部位的修复情况。",
+        "具体适用范围、办理要求及配套材料详见原文。",
+        "官网正文末段，随文表单与文字要求请对照查阅。"
+      ],
+      "decision": {
+        "docType": "标准规范",
+        "docStage": "常规发布",
+        "coreTracks": [
+          "智能建造"
+        ],
+        "domainTags": [
+          "智能建造",
+          "质量安全"
+        ],
+        "importanceScore": 92,
+        "tier": "L2",
+        "tierReason": "施工现场管理要求和附件表单值得对照查阅",
+        "lowConfidence": false,
+        "provider": "fixture",
+        "model": "fixture",
+        "decidedAt": "2026-09-04T03:00:00.000Z"
+      },
+      "ai": {
+        "summary": "文件明确房屋修缮工程现场管理的工作安排，并随文提供附件表单。附表将施工方案、开工前核对、隐蔽工程检查和竣工资料归集分开列示，便于项目人员按实际工序逐项确认。对于施工过程中发现的现场情况，正文要求在相应管理记录中说明处理方式，便于后续复查。表单中的填写说明给出了现场记录与附件材料的对应关系，归档时可按项目留存。组织现场作业时，应同时核对正文说明和表单备注。施工单位、监理人员和项目管理人员可据此查看各自需要提交或复核的资料。附件末页还列出表单填报与项目资料移交的衔接说明，供竣工验收前逐项核对。",
+        "keyPoints": [
+          "按附表核对现场记录和施工资料。",
+          "结合正式发布的表单填写说明检查竣工归档。",
+          "在开工前逐项确认施工方案。",
+          "按照实际工序完成隐蔽工程检查。",
+          "验收前核对资料移交记录。"
+        ],
+        "tags": [
+          "智能建造",
+          "质量安全"
+        ],
+        "importanceScore": 92,
+        "importanceReason": "现场记录与附件表单的对应关系会影响施工过程留痕。",
+        "eventTopicKey": null,
+        "attachmentUsed": true,
+        "attachmentNotes": "附表列明开工核对和竣工资料归集所需的项目记录。",
+        "provider": "fixture",
+        "model": "fixture",
+        "enrichedAt": "2026-09-04T03:05:00.000Z"
+      }
+    },
+    {
+      "id": 30,
+      "sourceId": "official-beijing",
+      "sourceName": "北京市住房和城乡建设委员会",
+      "sourceShortName": "北京住建",
+      "columnId": "policy",
+      "columnName": "政策文件",
+      "title": "关于规范房屋建筑工程冬期施工管理的通知",
+      "publisher": "北京市住房和城乡建设委员会",
+      "originalUrl": "https://zjw.beijing.gov.cn/sample/202609/30/index.shtml",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "进入冬期施工前应完成专项方案交底，并落实混凝土养护和测温记录。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 29,
+      "sourceId": "official-beijing",
+      "sourceName": "北京市住房和城乡建设委员会",
+      "sourceShortName": "北京住建",
+      "columnId": "policy",
+      "columnName": "政策文件",
+      "title": "关于推进工程建设项目电子资料归集的通知",
+      "publisher": "北京市住房和城乡建设委员会",
+      "originalUrl": "https://zjw.beijing.gov.cn/sample/202609/29/index.shtml",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "各参建单位应明确资料归集责任人，核验电子签章和文件目录。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 28,
+      "sourceId": "official-henan",
+      "sourceName": "河南省住房和城乡建设厅",
+      "sourceShortName": "河南住建",
+      "columnId": "notices",
+      "columnName": "通知公告",
+      "title": "关于公布绿色建材采信目录的公告",
+      "publisher": "河南省住房和城乡建设厅",
+      "originalUrl": "https://hnjs.henan.gov.cn/2026/09-03/28.html",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "经企业申报、形式审查与公示无异议，现将本批绿色建材采信目录予以公布。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 27,
+      "sourceId": "official-beijing",
+      "sourceName": "北京市住房和城乡建设委员会",
+      "sourceShortName": "北京住建",
+      "columnId": "policy",
+      "columnName": "政策文件",
+      "title": "关于加强既有建筑外墙保温修缮管理的通知",
+      "publisher": "北京市住房和城乡建设委员会",
+      "originalUrl": "https://zjw.beijing.gov.cn/sample/202609/27/index.shtml",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "修缮方案应结合基层状况和材料性能，提出样板施工与现场验收要求。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 26,
+      "sourceId": "official-beijing",
+      "sourceName": "北京市住房和城乡建设委员会",
+      "sourceShortName": "北京住建",
+      "columnId": "policy",
+      "columnName": "政策文件",
+      "title": "关于完善施工现场建筑起重机械管理的通知",
+      "publisher": "北京市住房和城乡建设委员会",
+      "originalUrl": "https://zjw.beijing.gov.cn/sample/202609/26/index.shtml",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "总承包单位应核对机械使用登记信息，并保留每次维护检查记录。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "配套说明",
+          "url": "https://zjw.beijing.gov.cn/sample/202609/26/notes.pdf"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "sourceId": "official-beijing",
+      "sourceName": "北京市住房和城乡建设委员会",
+      "sourceShortName": "北京住建",
+      "columnId": "policy",
+      "columnName": "政策文件",
+      "title": "关于规范老旧小区综合整治项目公示的通知",
+      "publisher": "北京市住房和城乡建设委员会",
+      "originalUrl": "https://zjw.beijing.gov.cn/sample/202609/25/index.shtml",
+      "publishedAt": "2026-09-03",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "实施单位应向居民公示改造范围、施工工期以及现场联系渠道。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "实施说明（样表）",
+          "url": "https://zjw.beijing.gov.cn/sample/202609/25/instructions.pdf"
+        },
+        {
+          "name": "情况报送表",
+          "url": "https://zjw.beijing.gov.cn/sample/202609/25/report.docx"
+        },
+        {
+          "name": "项目明细台账",
+          "url": "https://zjw.beijing.gov.cn/sample/202609/25/details.xlsx"
+        },
+        {
+          "name": "填报附件",
+          "url": "https://zjw.beijing.gov.cn/sample/202609/25/download?id=25"
+        },
+        {
+          "name": "附件清单",
+          "url": "https://zjw.beijing.gov.cn/sample/202609/25/P02026090300000000025.docx"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "sourceId": "official-shenzhen",
+      "sourceName": "深圳市住房和建设局",
+      "sourceShortName": "深圳住建",
+      "columnId": "notices",
+      "columnName": "通知公告",
+      "title": "关于报送房屋安全排查工作进度的通知",
+      "publisher": "深圳市住房和建设局",
+      "originalUrl": "https://zjj.sz.gov.cn/sample/202609/24/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "各区应逐栋核实隐患类型、处置措施及复核结论。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 23,
+      "sourceId": "official-shenzhen",
+      "sourceName": "深圳市住房和建设局",
+      "sourceShortName": "深圳住建",
+      "columnId": "notices",
+      "columnName": "通知公告",
+      "title": "关于征集建筑废弃物综合利用示范项目的通知",
+      "publisher": "深圳市住房和建设局",
+      "originalUrl": "https://zjj.sz.gov.cn/sample/202609/23/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "申报单位应说明废弃物来源、分类方式和再生产品的实际去向。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 22,
+      "sourceId": "official-shanxi",
+      "sourceName": "山西省住房和城乡建设厅",
+      "sourceShortName": "山西住建",
+      "columnId": "policy-documents",
+      "columnName": "政策文件",
+      "title": "关于印发住宅专项维修资金管理办法的通知",
+      "publisher": "山西省住房和城乡建设厅",
+      "originalUrl": "https://zjt.shanxi.gov.cn/zwgk/tfwj/202609/t20260902_22.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "办法对住宅专项维修资金交存标准、使用审批与应急支取程序作了细化规定。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 21,
+      "sourceId": "official-shenzhen",
+      "sourceName": "深圳市住房和建设局",
+      "sourceShortName": "深圳住建",
+      "columnId": "notices",
+      "columnName": "通知公告",
+      "title": "关于公布保障性住房样板间开放安排的公告",
+      "publisher": "深圳市住房和建设局",
+      "originalUrl": "https://zjj.sz.gov.cn/sample/202609/21/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "开放期间按预约时段入场，现场展示户型尺寸、交付标准和物业服务事项。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 20,
+      "sourceId": "official-shenzhen",
+      "sourceName": "深圳市住房和建设局",
+      "sourceShortName": "深圳住建",
+      "columnId": "notices",
+      "columnName": "通知公告",
+      "title": "关于开展施工现场高温作业检查的通知",
+      "publisher": "深圳市住房和建设局",
+      "originalUrl": "https://zjj.sz.gov.cn/sample/202609/20/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "各参建单位应完善轮休安排，检查工人休息区的饮水和降温设施。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "配套说明",
+          "url": "https://zjj.sz.gov.cn/sample/202609/20/notes.pdf"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "sourceId": "official-shenzhen",
+      "sourceName": "深圳市住房和建设局",
+      "sourceShortName": "深圳住建",
+      "columnId": "notices",
+      "columnName": "通知公告",
+      "title": "关于征集智能建造试点项目的通知",
+      "publisher": "深圳市住房和建设局",
+      "originalUrl": "https://zjj.sz.gov.cn/sample/202609/19/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "申报项目应说明数字化设计、施工机器人应用及现场实施条件。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "实施说明（样表）",
+          "url": "https://zjj.sz.gov.cn/sample/202609/19/instructions.pdf"
+        },
+        {
+          "name": "情况报送表",
+          "url": "https://zjj.sz.gov.cn/sample/202609/19/report.docx"
+        },
+        {
+          "name": "项目明细台账",
+          "url": "https://zjj.sz.gov.cn/sample/202609/19/details.xlsx"
+        },
+        {
+          "name": "填报附件",
+          "url": "https://zjj.sz.gov.cn/sample/202609/19/download?id=19"
+        },
+        {
+          "name": "附件清单",
+          "url": "https://zjj.sz.gov.cn/sample/202609/19/P02026090300000000019.docx"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "sourceId": "official-jiangsu",
+      "sourceName": "江苏省住房和城乡建设厅",
+      "sourceShortName": "江苏住建",
+      "columnId": "disclosure",
+      "columnName": "政府信息公开",
+      "title": "关于做好传统村落建筑测绘资料归档的通知",
+      "publisher": "江苏省住房和城乡建设厅",
+      "originalUrl": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/18/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "测绘成果应标明建筑位置、年代及现状，并保留现场调查记录。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 17,
+      "sourceId": "official-jiangsu",
+      "sourceName": "江苏省住房和城乡建设厅",
+      "sourceShortName": "江苏住建",
+      "columnId": "disclosure",
+      "columnName": "政府信息公开",
+      "title": "关于开展建筑节能工程专项检查的通知",
+      "publisher": "江苏省住房和城乡建设厅",
+      "originalUrl": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/17/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "检查组将抽查外墙保温材料进场复验记录和门窗安装验收资料。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 16,
+      "sourceId": "official-suzhou",
+      "sourceName": "苏州市住房和城乡建设局",
+      "sourceShortName": "苏州住建",
+      "columnId": "notices",
+      "columnName": "通知公告",
+      "title": "关于核发燃气经营许可证的通告",
+      "publisher": "苏州市住房和城乡建设局",
+      "originalUrl": "https://zfcjj.suzhou.gov.cn/szszjj/tzgg/202609/16.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "经资料审核及现场核查，现将本次核发燃气经营许可证企业名单予以通告。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 15,
+      "sourceId": "official-jiangsu",
+      "sourceName": "江苏省住房和城乡建设厅",
+      "sourceShortName": "江苏住建",
+      "columnId": "disclosure",
+      "columnName": "政府信息公开",
+      "title": "关于征集装配式装修工程示范案例的通知",
+      "publisher": "江苏省住房和城乡建设厅",
+      "originalUrl": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/15/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "申报材料应说明设计交付、部品采购和现场安装之间的协同方式。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 14,
+      "sourceId": "official-jiangsu",
+      "sourceName": "江苏省住房和城乡建设厅",
+      "sourceShortName": "江苏住建",
+      "columnId": "disclosure",
+      "columnName": "政府信息公开",
+      "title": "关于做好城镇燃气管网更新项目储备的通知",
+      "publisher": "江苏省住房和城乡建设厅",
+      "originalUrl": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/14/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "各设区市应结合隐患排查结果，明确拟更新管段和年度实施顺序。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "配套说明",
+          "url": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/14/notes.pdf"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "sourceId": "official-jiangsu",
+      "sourceName": "江苏省住房和城乡建设厅",
+      "sourceShortName": "江苏住建",
+      "columnId": "disclosure",
+      "columnName": "政府信息公开",
+      "title": "关于公布绿色农房建设技术服务事项的通知",
+      "publisher": "江苏省住房和城乡建设厅",
+      "originalUrl": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/13/index.shtml",
+      "publishedAt": "2026-09-02",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "技术服务覆盖农房选址、保温构造和现场施工质量检查。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "实施说明（样表）",
+          "url": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/13/instructions.pdf"
+        },
+        {
+          "name": "情况报送表",
+          "url": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/13/report.docx"
+        },
+        {
+          "name": "项目明细台账",
+          "url": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/13/details.xlsx"
+        },
+        {
+          "name": "填报附件",
+          "url": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/13/download?id=13"
+        },
+        {
+          "name": "附件清单",
+          "url": "https://jsszfhcxjst.jiangsu.gov.cn/sample/202609/13/P02026090300000000013.docx"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "sourceId": "official-shanghai",
+      "sourceName": "上海市住房和城乡建设管理委员会",
+      "sourceShortName": "上海住建",
+      "columnId": "disclosure",
+      "columnName": "主动公开文件",
+      "title": "关于征集历史风貌区建筑修缮案例的通知",
+      "publisher": "上海市住房和城乡建设管理委员会",
+      "originalUrl": "https://zjw.sh.gov.cn/sample/202609/12/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "案例材料应说明原有构件保护方式，并附修缮前后对照记录。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 11,
+      "sourceId": "official-shanghai",
+      "sourceName": "上海市住房和城乡建设管理委员会",
+      "sourceShortName": "上海住建",
+      "columnId": "disclosure",
+      "columnName": "主动公开文件",
+      "title": "关于完善建设项目竣工档案移交手续的通知",
+      "publisher": "上海市住房和城乡建设管理委员会",
+      "originalUrl": "https://zjw.sh.gov.cn/sample/202609/11/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "建设单位应核对电子档案目录，补齐隐蔽工程验收记录和竣工图。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 10,
+      "sourceId": "official-anhui",
+      "sourceName": "安徽省住房和城乡建设厅",
+      "sourceShortName": "安徽住建",
+      "columnId": "notices",
+      "columnName": "通知公告",
+      "title": "关于开展住宅小区物业服务质量提升行动的通知",
+      "publisher": "安徽省住房和城乡建设厅",
+      "originalUrl": "https://dohurd.ah.gov.cn/wjgk/tzgg/10.html",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "各地应围绕公共收益公示、设施维保及投诉闭环处理开展常态化抽查。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 9,
+      "sourceId": "official-shanghai",
+      "sourceName": "上海市住房和城乡建设管理委员会",
+      "sourceShortName": "上海住建",
+      "columnId": "disclosure",
+      "columnName": "主动公开文件",
+      "title": "关于印发绿色施工示范工地评价细则的通知",
+      "publisher": "上海市住房和城乡建设管理委员会",
+      "originalUrl": "https://zjw.sh.gov.cn/sample/202609/9/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "评价内容涵盖扬尘治理、建筑垃圾减量和临时设施循环利用。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 8,
+      "sourceId": "official-shanghai",
+      "sourceName": "上海市住房和城乡建设管理委员会",
+      "sourceShortName": "上海住建",
+      "columnId": "disclosure",
+      "columnName": "主动公开文件",
+      "title": "关于报送街区更新项目年度进展的通知",
+      "publisher": "上海市住房和城乡建设管理委员会",
+      "originalUrl": "https://zjw.sh.gov.cn/sample/202609/8/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "各区应按项目填报设计审批、现场施工及居民意见征集情况。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "配套说明",
+          "url": "https://zjw.sh.gov.cn/sample/202609/8/notes.pdf"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "sourceId": "official-shanghai",
+      "sourceName": "上海市住房和城乡建设管理委员会",
+      "sourceShortName": "上海住建",
+      "columnId": "disclosure",
+      "columnName": "主动公开文件",
+      "title": "关于开展既有多层住宅加装电梯质量检查的通知",
+      "publisher": "上海市住房和城乡建设管理委员会",
+      "originalUrl": "https://zjw.sh.gov.cn/sample/202609/7/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "本次检查聚焦井道结构连接、门套收口及施工期间的居民通行安排。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "实施说明（样表）",
+          "url": "https://zjw.sh.gov.cn/sample/202609/7/instructions.pdf"
+        },
+        {
+          "name": "情况报送表",
+          "url": "https://zjw.sh.gov.cn/sample/202609/7/report.docx"
+        },
+        {
+          "name": "项目明细台账",
+          "url": "https://zjw.sh.gov.cn/sample/202609/7/details.xlsx"
+        },
+        {
+          "name": "填报附件",
+          "url": "https://zjw.sh.gov.cn/sample/202609/7/download?id=7"
+        },
+        {
+          "name": "附件清单",
+          "url": "https://zjw.sh.gov.cn/sample/202609/7/P0202609030000000007.docx"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "sourceId": "official-mohurd",
+      "sourceName": "住房和城乡建设部",
+      "sourceShortName": "住建部",
+      "columnId": "news",
+      "columnName": "建设要闻",
+      "title": "住房品质提升现场交流活动举行",
+      "publisher": "住房和城乡建设部",
+      "originalUrl": "https://www.mohurd.gov.cn/sample/202609/6/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "与会代表围绕既有住宅适老化改造和公共空间改善交流了实施经验。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 5,
+      "sourceId": "official-mohurd",
+      "sourceName": "住房和城乡建设部",
+      "sourceShortName": "住建部",
+      "columnId": "policy",
+      "columnName": "政策发布",
+      "title": "关于完善城市排水防涝设施台账的通知",
+      "publisher": "住房和城乡建设部",
+      "originalUrl": "https://www.mohurd.gov.cn/sample/202609/5/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "各地应结合汛后巡查，对易涝积水点位、泵站和应急设备逐项复核。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 4,
+      "sourceId": "official-mohurd",
+      "sourceName": "住房和城乡建设部",
+      "sourceShortName": "住建部",
+      "columnId": "consultations",
+      "columnName": "标准征求意见",
+      "title": "关于征求工程建设数字化交付标准意见的函",
+      "publisher": "住房和城乡建设部",
+      "originalUrl": "https://www.mohurd.gov.cn/sample/202609/4/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "征求意见稿明确了勘察、设计和施工各阶段的信息交付内容。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 3,
+      "sourceId": "official-mohurd",
+      "sourceName": "住房和城乡建设部",
+      "sourceShortName": "住建部",
+      "columnId": "standards",
+      "columnName": "标准公告",
+      "title": "关于发布住宅无障碍设施验收技术标准的公告",
+      "publisher": "住房和城乡建设部",
+      "originalUrl": "https://www.mohurd.gov.cn/sample/202609/3/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "标准对小区入口、公共通道、电梯候梯厅等部位的验收方法作了说明。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    },
+    {
+      "id": 2,
+      "sourceId": "official-mohurd",
+      "sourceName": "住房和城乡建设部",
+      "sourceShortName": "住建部",
+      "columnId": "news",
+      "columnName": "建设要闻",
+      "title": "全国城市体检工作交流会召开",
+      "publisher": "住房和城乡建设部",
+      "originalUrl": "https://www.mohurd.gov.cn/sample/202609/2/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "参会城市交流了住房安全、社区服务设施和城市排水等方面的问题清单。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "配套说明",
+          "url": "https://www.mohurd.gov.cn/sample/202609/2/notes.pdf"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "sourceId": "official-mohurd",
+      "sourceName": "住房和城乡建设部",
+      "sourceShortName": "住建部",
+      "columnId": "policy",
+      "columnName": "政策发布",
+      "title": "关于推进城镇老旧小区管线更新的通知",
+      "publisher": "住房和城乡建设部",
+      "originalUrl": "https://www.mohurd.gov.cn/sample/202609/1/index.shtml",
+      "publishedAt": "2026-09-01",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "本次改造重点核查供水、排水和燃气管线的权属、材质及使用年限。",
+        "具体适用范围、办理要求及配套材料详见原文。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": [
+        {
+          "name": "实施说明（样表）",
+          "url": "https://www.mohurd.gov.cn/sample/202609/1/instructions.pdf"
+        },
+        {
+          "name": "情况报送表",
+          "url": "https://www.mohurd.gov.cn/sample/202609/1/report.docx"
+        },
+        {
+          "name": "项目明细台账",
+          "url": "https://www.mohurd.gov.cn/sample/202609/1/details.xlsx"
+        },
+        {
+          "name": "填报附件",
+          "url": "https://www.mohurd.gov.cn/sample/202609/1/download?id=1"
+        },
+        {
+          "name": "附件清单",
+          "url": "https://www.mohurd.gov.cn/sample/202609/1/P0202609030000000001.docx"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "sourceId": "official-tianjin",
+      "sourceName": "天津市住房和城乡建设委员会",
+      "sourceShortName": "天津住建",
+      "columnId": "notices",
+      "columnName": "通知公告",
+      "title": "关于报送汛期住宅小区排水设施巡查情况的通知",
+      "publisher": "天津市住房和城乡建设委员会",
+      "originalUrl": "https://zfcxjs.tj.gov.cn/sample/202608/37/index.shtml",
+      "publishedAt": "2026-08-31",
+      "collectedAt": "2026-09-04T03:20:00.000Z",
+      "excerptParagraphs": [
+        "请各区汇总住宅小区雨水口、排水泵和地下车库出入口的巡查情况。",
+        "发现积水或设备故障的，应在巡查记录中注明点位、处置措施和复查结果。"
+      ],
+      "bodyStatus": "ok",
+      "attachments": []
+    }
+  ]
+}

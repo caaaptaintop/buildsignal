@@ -1,0 +1,34 @@
+{
+  "name": "construction-watch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "enrich": "tsx src/cli/enrich.ts",
+    "verify:privacy": "tsx src/cli/verify-privacy.ts",
+    "collect": "tsx src/cli/collect.ts",
+    "build:site": "tsx src/site/cli.ts",
+    "verify:remote": "tsx src/cli/verify-remote.ts",
+    "publish:once": "tsx src/cli/publish-once.ts",
+    "scheduler:tick": "tsx src/cli/scheduler-tick.ts",
+    "launchd:render": "tsx src/scheduler/launchd.ts",
+    "release:import": "tsx src/cli/import-release.ts",
+    "release:saved": "tsx src/cli/publish-saved.ts"
+  },
+  "dependencies": {
+    "cheerio": "1.1.2",
+    "iconv-lite": "0.7.0",
+    "pg": "8.16.3",
+    "undici": "7.30.5"
+  },
+  "devDependencies": {
+    "@types/pg": "8.15.5",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vitest": "3.2.6",
+    "wrangler": "4.173.0"
+  }
+}
