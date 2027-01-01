@@ -16,7 +16,8 @@
     "scheduler:tick": "tsx src/cli/scheduler-tick.ts",
     "launchd:render": "tsx src/scheduler/launchd.ts",
     "release:import": "tsx src/cli/import-release.ts",
-    "release:saved": "tsx src/cli/publish-saved.ts"
+    "release:saved": "tsx src/cli/publish-saved.ts",
+    "demo": "npm run build:site -- --input test/fixtures/sample-site-snapshot.json --include-saved-ai --out-dir demo-site && vite preview --outDir demo-site --host 127.0.0.1 --port 8080"
   },
   "dependencies": {
     "cheerio": "1.1.2",
@@ -28,6 +29,7 @@
     "@types/pg": "8.15.5",
     "tsx": "4.20.6",
     "typescript": "5.9.3",
+    "vite": "7.3.8",
     "vitest": "3.2.6",
     "wrangler": "4.173.0"
   }
