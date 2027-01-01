@@ -96,6 +96,10 @@ npm test -- --no-file-parallelism
 - 默认调度模板使用 macOS launchd，按北京时间 07:00、12:00、20:00 检查出刊。外部凭据助手和服务账号不随仓库分发。部署前按[取密接口](src/scheduler/credentials.ts)配置自己的只读凭据来源。
 - 取密超时、钥匙串不可用或 CLI 读取失败时，调度器会退避重验。绑定、条目或字段校验失败时会暂停自动发布。请勿提交密钥、环境文件、数据库备份或运行日志。
 
-## 来源与声明
+## 开源协议与内容来源
+
+BuildSignal 的原创代码采用 [MIT 协议](LICENSE)，版权归 caaaptaintop 所有。使用、修改或分发代码时，请保留版权和许可声明。
+
+政府原文、附件及第三方素材不在本项目的 MIT 授权范围内。复用这些内容时，请核对原始来源及其使用条件。
 
 政府文件和解读以发布部门原文为准。本站生成的分类、摘要与关联仅供检索参考。项目参考 [AIHOT](https://github.com/KKKKhazix/AIHOT/tree/727dde4)，详见[上游许可声明](THIRD_PARTY_NOTICES.md)。
